@@ -1,6 +1,6 @@
-# 🚀 Aprendiendo React 2026 — De Cero a Experto Empresarial
+# 🚀 React Mastery Roadmap
 
-Ruta completa para aprender **React 19+** desde los fundamentos hasta arquitecturas empresariales. Cada concepto tiene su propia carpeta con teoría, ejemplos y ejercicios.
+Ruta completa para aprender **React 19+** desde los fundamentos hasta arquitecturas empresariales (57 módulos). Cada concepto tiene su propia carpeta con teoría, ejemplos y ejercicios.
 
 ## 📦 Requisitos
 
@@ -250,4 +250,4 @@ npm run dev
 
 ---
 
-> **React 2026 — Aprende haciendo, construye como profesional.**
+> **React Mastery Roadmap — Aprende haciendo, construye como profesional.**
