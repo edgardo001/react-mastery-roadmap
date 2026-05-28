@@ -1,0 +1,92 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 2rem;
+}
+
+.app { max-width: 900px; margin: 0 auto; }
+
+.title { font-size: 2rem; color: #38bdf8; margin-bottom: 0.3rem; }
+.subtitle { color: #64748b; margin-bottom: 2rem; }
+.section { margin-bottom: 2.5rem; }
+.section h2 { font-size: 1rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1rem; }
+
+/* Toolbar */
+.toolbar { display: flex; gap: 1rem; margin-bottom: 1rem; align-items: center; flex-wrap: wrap; }
+.search-input {
+  flex: 1; min-width: 200px; padding: 0.7rem 1rem;
+  background: #1e293b; border: 1px solid #334155; border-radius: 8px;
+  color: #e2e8f0; font-size: 1rem;
+}
+.search-input:focus { outline: none; border-color: #38bdf8; }
+
+/* View Toggle */
+.view-toggle { display: flex; gap: 0; }
+.toggle-btn {
+  padding: 0.6rem 1rem; border: 1px solid #334155;
+  background: #1e293b; color: #94a3b8; cursor: pointer; font-size: 0.85rem;
+}
+.toggle-btn:first-child { border-radius: 8px 0 0 8px; }
+.toggle-btn:last-child { border-radius: 0 8px 8px 0; }
+.toggle-btn.active { background: #38bdf8; color: #0f172a; border-color: #38bdf8; font-weight: 600; }
+
+/* Product List */
+.product-list.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.product-list.list { display: flex; flex-direction: column; gap: 0.5rem; }
+.product-list.list .product-card { flex-direction: row; align-items: center; }
+.product-list.list .product-image { width: 60px; height: 60px; }
+
+.product-card {
+  background: #1e293b; border: 1px solid #334155; border-radius: 12px;
+  padding: 1rem; display: flex; flex-direction: column; gap: 0.8rem;
+  transition: border-color 0.2s;
+}
+.product-card:hover { border-color: #38bdf8; }
+
+.product-image { width: 100%; height: 120px; border-radius: 8px; overflow: hidden; }
+.product-image img { width: 100%; height: 100%; object-fit: cover; }
+.product-image-placeholder {
+  width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #334155, #1e293b);
+  font-size: 2rem; color: #64748b; font-weight: bold;
+}
+
+.product-name { font-size: 1rem; color: #f1f5f9; }
+.product-category { font-size: 0.8rem; color: #64748b; }
+.product-price { font-size: 1.1rem; color: #fbbf24; font-weight: bold; }
+
+.no-results { text-align: center; padding: 3rem; color: #64748b; }
+.no-results-icon { font-size: 2rem; display: block; margin-bottom: 0.5rem; }
+
+/* Accordion */
+.accordion-title { margin-bottom: 1rem; color: #f1f5f9; }
+.accordion-item { border: 1px solid #334155; border-radius: 8px; margin-bottom: 0.5rem; overflow: hidden; }
+.accordion-header {
+  width: 100%; display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem; background: #1e293b; border: none; color: #e2e8f0;
+  cursor: pointer; font-size: 1rem; text-align: left;
+}
+.accordion-header:hover { background: #334155; }
+.accordion-item.open .accordion-header { border-bottom: 1px solid #334155; }
+.accordion-icon { font-size: 1.2rem; color: #38bdf8; }
+.accordion-content { padding: 1rem; background: #0f172a; color: #94a3b8; line-height: 1.6; }
+
+/* Pagination */
+.pagination-section h3 { margin-bottom: 1rem; color: #f1f5f9; }
+.pagination-list { margin-bottom: 1rem; }
+.pagination-item {
+  padding: 0.8rem 1rem; background: #1e293b;
+  border: 1px solid #334155; border-radius: 8px; margin-bottom: 0.4rem;
+  color: #e2e8f0;
+}
+.pagination-controls { display: flex; justify-content: center; align-items: center; gap: 1rem; }
+.pagination-controls button {
+  padding: 0.5rem 1rem; border: 1px solid #334155; border-radius: 6px;
+  background: #1e293b; color: #e2e8f0; cursor: pointer;
+}
+.pagination-controls button:disabled { opacity: 0.4; cursor: not-allowed; }
+.pagination-controls button:hover:not(:disabled) { background: #334155; border-color: #38bdf8; }
+.page-info { color: #94a3b8; font-size: 0.9rem; }
