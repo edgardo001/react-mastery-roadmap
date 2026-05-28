@@ -64,6 +64,11 @@ react/
 ├── 50-data-viz/             # Data Visualization (Recharts + D3)
 ├── 51-database/             # Prisma ORM, SQLite, Express API
 ├── 52-ci-cd-avanzado/       # CI/CD avanzado, blue/green, canary, GitHub Actions
+├── 53-react-native/         # React Native con Expo, navegación, APIs nativas
+├── 54-ai-integration/       # LLMs, OpenAI, streaming, RAG, prompt engineering
+├── 55-real-time-collab/     # Y.js, CRDTs, edición colaborativa en tiempo real
+├── 56-rsc-avanzado/         # Next.js RSC avanzado: Server Actions, Streaming, Suspense
+├── 57-threejs/              # 3D con React Three Fiber, animaciones, partículas
 └── README.md                # ← Este archivo
 ```
 
@@ -154,6 +159,16 @@ react/
 | 51 | `51-database` | Prisma ORM, SQLite, Express CRUD, migraciones, seed |
 | 52 | `52-ci-cd-avanzado` | GitHub Actions multi-etapa, blue/green, canary, Docker multi-stage |
 
+## 📱 Nivel 8 — Especialización Moderna (Días 53–57)
+
+| # | Carpeta | Tema |
+|---|---------|------|
+| 53 | `53-react-native` | React Native con Expo, navegación, FlatList, AsyncStorage, haptics |
+| 54 | `54-ai-integration` | LLMs, OpenAI/Claude, streaming SSE, RAG, prompt playground |
+| 55 | `55-real-time-collab` | Y.js, CRDTs, WebSocket, edición colaborativa, awareness, cursores |
+| 56 | `56-rsc-avanzado` | Next.js RSC, Server Actions, Streaming, Suspense, revalidación |
+| 57 | `57-threejs` | Three.js, React Three Fiber, R3F, Drei, animaciones 3D, partículas |
+
 ## 🛠️ Tecnologías y Librerías
 
 | Herramienta | Uso |
@@ -197,6 +212,14 @@ react/
 | **Vitest** | Testing unitario con cobertura |
 | **Playwright** | Testing E2E multi-navegador |
 | **GitHub Actions** | CI/CD pipelines |
+| **Expo** | React Native framework para mobile |
+| **Y.js** | CRDTs para edición colaborativa |
+| **Three.js** | 3D graphics library |
+| **React Three Fiber** | Three.js declarativo para React |
+| **Drei** | Utilidades R3F (controles, sombras, texto) |
+| **OpenAI / Claude** | Integración de LLMs |
+| **Leva** | Paneles de control para 3D |
+| **lucide-react** | Iconos para React |
 
 ## 🚀 Cómo usar este repositorio
 
@@ -204,13 +227,18 @@ react/
 # 1. Clona o crea la carpeta raíz
 cd react
 
-# 2. Cada carpeta contiene su propio proyecto Vite
+# 2. Cada carpeta contiene su propio proyecto (Vite, Expo o Next.js)
 #    Ejemplo: entrar a una carpeta e iniciar
 cd 02-intro-react
 npm install
 npm run dev
 
-# 3. Sigue el orden numérico recomendado
+# 3. Para proyectos especiales:
+#    Módulo 53 (React Native): npx expo start
+#    Módulo 56 (Next.js RSC):   npm run dev
+#    Módulos 47, 51, 54, 55:    npm run dev:all (frontend + servidor)
+
+# 4. Sigue el orden numérico recomendado
 ```
 
 ## 📖 Metodología
