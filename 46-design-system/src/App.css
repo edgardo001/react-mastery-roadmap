@@ -1,0 +1,167 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+img, svg, video, canvas {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes slideInFromRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideOutToRight {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes zoomOut {
+  from { transform: scale(1); opacity: 1; }
+  to { transform: scale(0.95); opacity: 0; }
+}
+
+@keyframes slideInFromTop {
+  from { transform: translateY(-10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-in {
+  animation-duration: 200ms;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards;
+}
+
+.animate-out {
+  animation-duration: 150ms;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+.data-\[state\=open\]\:animate-in[data-state="open"] {
+  animation-name: fadeIn;
+}
+
+.data-\[state\=closed\]\:animate-out[data-state="closed"] {
+  animation-name: fadeOut;
+}
+
+.fade-in-0 { opacity: 0; }
+.zoom-in-95 { transform: scale(0.95); }
+.zoom-out-95 { transform: scale(1.05); }
+
+.data-\[state\=open\]\:fade-in-0[data-state="open"] { opacity: 0; }
+.data-\[state\=open\]\:zoom-in-95[data-state="open"] { transform: scale(0.95); }
+.data-\[state\=closed\]\:fade-out-0[data-state="closed"] { opacity: 0; }
+.data-\[state\=closed\]\:zoom-out-95[data-state="closed"] { transform: scale(0.95); }
+.data-\[state\=open\]\:slide-in-from-right[data-state="open"] { animation-name: slideInFromRight; }
+.data-\[state\=closed\]\:slide-out-to-right[data-state="closed"] { animation-name: slideOutToRight; }
+.data-\[state\=open\]\:slide-in-from-top-\[48\%\][data-state="open"] { animation-name: slideInFromTop; }
+
+@keyframes slideInFromLeft1 {
+  from { transform: translateX(50px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.slide-in-from-left-1\/2[data-state="open"] {
+  animation-name: slideInFromLeft1;
+}
+
+.data-\[state\=open\]\:slide-in-from-left-1\/2[data-state="open"] {
+  animation-name: slideInFromLeft1;
+}
+
+.data-\[state\=closed\]\:slide-out-to-left-1\/2[data-state="closed"] {
+  animation-name: fadeOut;
+}
+
+.data-\[state\=closed\]\:slide-out-to-top-\[48\%\][data-state="closed"] {
+  animation-name: fadeOut;
+}
+
+/* Radix Toast animations */
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideOutRight {
+  from { transform: translateX(0); opacity: 1; }
+  to { transform: translateX(100%); opacity: 0; }
+}
+
+[data-state="open"] {
+  animation-name: slideInRight;
+  animation-duration: 200ms;
+  animation-timing-function: ease-out;
+}
+
+[data-state="closed"] {
+  animation-name: slideOutRight;
+  animation-duration: 150ms;
+  animation-timing-function: ease-in;
+}

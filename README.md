@@ -52,6 +52,18 @@ react/
 ├── 38-ddd/                  # Domain-Driven Design (Value Objects, Aggregates)
 ├── 39-springboot-jwt/       # Spring Boot + JWT + React (backend empresarial)
 ├── 40-dotnet-jwt/           # .NET 10 + JWT + React (backend empresarial)
+├── 41-observability/        # Sentry, OpenTelemetry, logs, métricas, trazas
+├── 42-feature-flags/        # Feature flags, releases graduales, A/B testing
+├── 43-oauth/                # OAuth 2.0, Auth0, login social
+├── 44-graphql/              # GraphQL + Apollo Client
+├── 45-seguridad/            # OWASP, CSP, XSS, CSRF, headers de seguridad
+├── 46-design-system/        # Design System con Radix UI + Shadcn
+├── 47-bff/                  # Backend for Frontend (BFF) con Express
+├── 48-pwa/                  # PWA, Service Workers, offline, push notifications
+├── 49-xstate/               # State Machines con XState
+├── 50-data-viz/             # Data Visualization (Recharts + D3)
+├── 51-database/             # Prisma ORM, SQLite, Express API
+├── 52-ci-cd-avanzado/       # CI/CD avanzado, blue/green, canary, GitHub Actions
 └── README.md                # ← Este archivo
 ```
 
@@ -125,6 +137,23 @@ react/
 | 39 | `39-springboot-jwt` | Spring Boot 3 + JWT (access/refresh) + React + Docker |
 | 40 | `40-dotnet-jwt` | .NET 10 + JWT (access/refresh) + React + Docker |
 
+## 📊 Nivel 7 — DevOps & Enterprise (Días 41–52)
+
+| # | Carpeta | Tema |
+|---|---------|------|
+| 41 | `41-observability` | Sentry, OpenTelemetry, Web Vitals, logs estructurados, monitoreo |
+| 42 | `42-feature-flags` | Feature flags, kill switches, rollout gradual, targeting por usuario |
+| 43 | `43-oauth` | OAuth 2.0, Auth0, PKCE, login con Google/GitHub/Microsoft |
+| 44 | `44-graphql` | Apollo Client, queries, mutations, caché normalizada, paginación |
+| 45 | `45-seguridad` | OWASP Top 10, CSP, XSS, CSRF, sanitización, DOMPurify |
+| 46 | `46-design-system` | Radix UI, CVA, design tokens, Storybook, modo oscuro |
+| 47 | `47-bff` | Backend for Frontend, Express BFF, rate limiting, agregación |
+| 48 | `48-pwa` | Service Workers, IndexedDB, offline-first, push notifications |
+| 49 | `49-xstate` | State machines, XState, checkouts multi-paso, flujos complejos |
+| 50 | `50-data-viz` | Recharts, D3.js, dashboards ejecutivos, KPIs interactivos |
+| 51 | `51-database` | Prisma ORM, SQLite, Express CRUD, migraciones, seed |
+| 52 | `52-ci-cd-avanzado` | GitHub Actions multi-etapa, blue/green, canary, Docker multi-stage |
+
 ## 🛠️ Tecnologías y Librerías
 
 | Herramienta | Uso |
@@ -150,6 +179,24 @@ react/
 | **Socket.io** | WebSockets / tiempo real |
 | **Spring Boot** | Backend Java empresarial con JWT |
 | **.NET 10** | Backend C# empresarial con JWT |
+| **Sentry** | Error tracking y performance monitoring |
+| **OpenTelemetry** | Trazas distribuidas y métricas |
+| **Auth0** | OAuth 2.0 / OpenID Connect como servicio |
+| **Apollo Client** | GraphQL client con caché normalizada |
+| **GraphQL** | Lenguaje de consulta para APIs |
+| **Radix UI** | Primitivas headless accesibles |
+| **Shadcn / CVA** | Design system utilities |
+| **Recharts** | Gráficos declarativos para React |
+| **D3.js** | Visualización de datos con SVG |
+| **XState** | Máquinas de estado finitas |
+| **Prisma** | ORM type-safe para Node.js |
+| **DOMPurify** | Sanitización de HTML contra XSS |
+| **web-vitals** | Métricas Core Web Vitals |
+| **idb** | IndexedDB con promesas |
+| **vite-plugin-pwa** | Service Workers y manifest |
+| **Vitest** | Testing unitario con cobertura |
+| **Playwright** | Testing E2E multi-navegador |
+| **GitHub Actions** | CI/CD pipelines |
 
 ## 🚀 Cómo usar este repositorio
 
