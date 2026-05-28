@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - Jwt__Secret=${JWT_SECRET:-clave-super-secreta-docker-dotnet-2026}
+      - Jwt__AccessTokenExpirationMinutes=${JWT_ACCESS_EXPIRATION:-15}
+      - Jwt__RefreshTokenExpirationDays=${JWT_REFRESH_EXPIRATION:-7}
