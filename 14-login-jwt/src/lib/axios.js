@@ -1,9 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://api.example.com',
-  timeout: 10000,
-  headers: { 'Content-Type': 'application/json' },
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3001/api',
 });
 
 let isRefreshing = false;
@@ -46,7 +44,7 @@ api.interceptors.response.use(
 
       try {
         const refreshToken = localStorage.getItem('refresh_token');
-        const response = await axios.post('https://api.example.com/auth/refresh', { refreshToken });
+        const response = await axios.post(`${import.meta.env.VITE_API_URL || 'http://localhost:3001/api'}/auth/refresh`, { refreshToken });
         const { access_token } = response.data;
 
         localStorage.setItem('access_token', access_token);
