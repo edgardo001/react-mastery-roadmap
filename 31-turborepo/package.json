@@ -1,0 +1,6 @@
+{
+  "name": "31-turborepo",
+  "private": true,
+  "scripts": { "dev": "turbo dev", "build": "turbo build", "lint": "turbo lint" },
+  "devDependencies": { "turbo": "^2.3.0" }
+}
