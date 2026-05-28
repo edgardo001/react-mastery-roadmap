@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 - Fundamentos JS</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Fundamentos de JavaScript ES6+</h1>
+    <p>Abre la consola (F12) para ver los resultados o usa los botones:</p>
+
+    <div class="buttons">
+      <button onclick="runConcept('letConst')">let/const vs var</button>
+      <button onclick="runConcept('arrow')">Arrow Functions</button>
+      <button onclick="runConcept('template')">Template Strings</button>
+      <button onclick="runConcept('destructuring')">Destructuring</button>
+      <button onclick="runConcept('spread')">Spread/Rest</button>
+      <button onclick="runConcept('modules')">ES Modules</button>
+      <button onclick="runConcept('promises')">Promesas</button>
+      <button onclick="runConcept('async')">Async/Await</button>
+      <button onclick="runConcept('arrayMethods')">Array Methods</button>
+      <button onclick="runConcept('all')">Ejecutar Todo</button>
+    </div>
+
+    <div id="output" class="output">
+      <p><em>Haz clic en un botón para ver el resultado...</em></p>
+    </div>
+  </div>
+
+  <script type="module" src="/src/ejercicios.js"></script>
+</body>
+</html>
