@@ -36,6 +36,22 @@ react/
 ├── 22-typescript-react/     # TypeScript + React
 ├── 23-arquitectura/         # Arquitectura limpia para apps empresariales
 ├── 24-docker-despliegue/    # Docker, CI/CD, deploy producción
+├── 25-next-js/              # Next.js App Router, Server Components, Server Actions
+├── 26-tailwind-css/         # Tailwind CSS, utilidades, responsive, dark mode
+├── 27-e2e-playwright/       # E2E testing con Playwright
+├── 28-framer-motion/        # Animaciones con Framer Motion
+├── 29-i18n/                 # Internacionalización (react-i18next)
+├── 30-storybook/            # Catálogo de componentes con Storybook
+├── 31-turborepo/            # Monorepos con Turborepo
+├── 32-websockets/           # Tiempo real con Socket.io
+├── 33-accesibilidad/        # Accesibilidad web (WCAG, ARIA)
+├── 34-arquitectura-hexagonal/  # Arquitectura Hexagonal (Ports & Adapters)
+├── 35-monolito-modular/     # Monolito Modular con módulos independientes
+├── 36-event-driven/         # Arquitectura Orientada a Eventos (Event Bus + SAGA)
+├── 37-microfrontends/       # Microfrontends con Module Federation
+├── 38-ddd/                  # Domain-Driven Design (Value Objects, Aggregates)
+├── 39-springboot-jwt/       # Spring Boot + JWT + React (backend empresarial)
+├── 40-dotnet-jwt/           # .NET 10 + JWT + React (backend empresarial)
 └── README.md                # ← Este archivo
 ```
 
@@ -78,6 +94,37 @@ react/
 | 23 | `23-arquitectura` | Feature folders, servicios, hooks, layouts, guards, enterprise patterns |
 | 24 | `24-docker-despliegue` | Docker multi-stage, NGINX, GitHub Actions, deploy a VPS/cloud |
 
+## 🌟 Nivel 4 — Especialización (Días 25–33)
+
+| # | Carpeta | Tema |
+|---|---------|------|
+| 25 | `25-next-js` | Next.js App Router, Server Components, Server Actions, Streaming, SEO |
+| 26 | `26-tailwind-css` | Tailwind CSS: utilidades, responsivo, dark mode, clsx |
+| 27 | `27-e2e-playwright` | Playwright: navegador real, Page Object Model, API tests |
+| 28 | `28-framer-motion` | Framer Motion: animations, gestures, AnimatePresence, scroll |
+| 29 | `29-i18n` | i18next: traducciones, detección de idioma, plurales, formatos |
+| 30 | `30-storybook` | Storybook: stories, controles, decoradores, documentación visual |
+| 31 | `31-turborepo` | Turborepo: monorepo, caching, workspaces, tareas paralelas |
+| 32 | `32-websockets` | Socket.io: chat en tiempo real, eventos, broadcast |
+| 33 | `33-accesibilidad` | WCAG 2.2, ARIA, foco, teclado, screen readers |
+
+## 🏛️ Nivel 5 — Arquitecturas Software (Días 34–38)
+
+| # | Carpeta | Tema |
+|---|---------|------|
+| 34 | `34-arquitectura-hexagonal` | Puertos y Adaptadores, dominio puro, infraestructura intercambiable |
+| 35 | `35-monolito-modular` | Módulos independientes, shared kernel, comunicación entre módulos |
+| 36 | `36-event-driven` | Event Bus, eventos de dominio, SAGA, suscriptores desacoplados |
+| 37 | `37-microfrontends` | Module Federation, host/remote, comunicación cross-MF, despliegue independiente |
+| 38 | `38-ddd` | Value Objects, Entities, Aggregates, Repository, Domain Events, Lenguaje Ubicuo |
+
+## ☕ Nivel 6 — Backends Empresariales (Días 39–40)
+
+| # | Carpeta | Tema |
+|---|---------|------|
+| 39 | `39-springboot-jwt` | Spring Boot 3 + JWT (access/refresh) + React + Docker |
+| 40 | `40-dotnet-jwt` | .NET 10 + JWT (access/refresh) + React + Docker |
+
 ## 🛠️ Tecnologías y Librerías
 
 | Herramienta | Uso |
@@ -93,6 +140,16 @@ react/
 | **Vitest + Testing Library** | Testing unitario |
 | **Express** | Servidor Node.js |
 | **Docker** | Contenerización |
+| **Next.js** | Meta-framework React (SSR, RSC, Server Actions) |
+| **Tailwind CSS** | Estilos utilitarios |
+| **Playwright** | Testing E2E multi-navegador |
+| **Framer Motion** | Animaciones declarativas |
+| **i18next** | Internacionalización |
+| **Storybook** | Catálogo de componentes |
+| **Turborepo** | Monorepo manager |
+| **Socket.io** | WebSockets / tiempo real |
+| **Spring Boot** | Backend Java empresarial con JWT |
+| **.NET 10** | Backend C# empresarial con JWT |
 
 ## 🚀 Cómo usar este repositorio
 
