@@ -1,4 +1,45 @@
+### .NET ###
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+.vs/
+*.DotSettings.user
+Debug/
+Release/
+*.nupkg
+[Rr]eleases/
+[Pp]ackages/
+*.nuget.props
+*.nuget.targets
+packages/
+*.nupkg
+
+### Visual Studio ###
+.vs/
+*.sln.ide/
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pidbxml
+*.publishsettings
 node_modules/
-dist/
-.env
-*.local
+
+### JetBrains Rider ###
+.idea/
+*.sln.iml
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Frontend (React) ###
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.local
+
+### Docker ###
+docker-compose.override.yml
